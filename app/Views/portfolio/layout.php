@@ -1,0 +1,1 @@
+<?= $this->include('portfolio/partials/header') ?><?= $this->include('portfolio/partials/nav') ?><main class="container py-4 py-lg-5"><?= $this->renderSection('content') ?></main><?= $this->include('portfolio/partials/footer') ?>

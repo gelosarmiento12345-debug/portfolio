@@ -1,0 +1,223 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+/* ========================================
+   1. CSS VARIABLES
+======================================== */
+:root {
+    --silver: #C0C0C0;
+    --midnight: #172554;
+    --charcoal: #1C1C1E;
+    --platinum: #F5F5F5;
+    --slate: #708090;
+    --light-silver: #E5E7EB;
+}
+
+/* ========================================
+   2. GLOBAL STYLES
+======================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #eef0f3;
+    color: var(--charcoal);
+    min-height: 100vh;
+}
+
+/* ========================================
+   3. NAVIGATION BAR
+======================================== */
+.site-nav {
+    background-color: var(--charcoal);
+    border-bottom: 1px solid #45454a;
+}
+
+.navbar-brand {
+    letter-spacing: 0.16em;
+}
+
+.navbar-brand span {
+    color: var(--silver);
+}
+
+.nav-link {
+    color: #d8d8dc !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* ========================================
+   4. FOOTER
+======================================== */
+.site-footer {
+    background-color: var(--charcoal);
+    color: #d7d7dc;
+}
+
+/* ========================================
+   5. PAGE HEADINGS
+======================================== */
+.page-heading {
+    padding: 1rem 0 1.5rem;
+}
+
+.eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    color: var(--slate);
+}
+
+/* ========================================
+   6. CONTENT CARDS AND PANELS
+======================================== */
+.content-panel,
+.contact-card,
+.contact-aside,
+.school-card,
+.developer-card {
+    background-color: #ffffff;
+    border: 1px solid var(--light-silver);
+    border-radius: 1.2rem;
+    padding: 1.7rem;
+    box-shadow: 0 12px 35px #1725540b;
+}
+
+/* ========================================
+   7. SKILL CHIPS
+======================================== */
+.skill-chip {
+    background-color: #e8eaed;
+    color: #293244;
+    border: 1px solid #d3d7dc;
+    border-radius: 99px;
+    padding: 0.42rem 0.75rem;
+    font-size: 0.82rem;
+}
+
+/* ========================================
+   8. BUTTONS
+======================================== */
+.btn-silver {
+    background: linear-gradient(135deg, #f5f5f5, #aeb4bd);
+    border: 1px solid #aeb4bd;
+    color: #172033;
+    font-weight: 700;
+    padding: 0.7rem 1.15rem;
+}
+
+.btn-silver:hover {
+    background-color: #d2d5da;
+    color: #111111;
+}
+
+/* ========================================
+   9. PROJECT CARDS
+======================================== */
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid var(--light-silver);
+    border-radius: 1.1rem;
+    overflow: hidden;
+    box-shadow: 0 10px 30px #1725540b;
+    transition: transform 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background-color: #dfe2e7;
+}
+
+/* ========================================
+   10. SCHOOL BANNER
+======================================== */
+.school-banner {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background-color: #ffffff;
+    border-radius: 1.2rem;
+    padding: 1.5rem;
+    border: 1px solid var(--light-silver);
+}
+
+.school-banner img {
+    width: 180px;
+    max-width: 35%;
+    height: 125px;
+    object-fit: contain;
+}
+
+/* ========================================
+   11. SCHOOL AND DEVELOPER CARDS
+======================================== */
+.school-card {
+    padding: 1.5rem;
+}
+
+.developer-card {
+    padding: 2rem;
+}
+
+/* ========================================
+   12. FORM CONTROLS
+======================================== */
+.form-control {
+    padding: 0.75rem;
+    border-color: #cfd3d9;
+}
+
+.form-control:focus {
+    border-color: var(--slate);
+    box-shadow: 0 0 0 0.2rem #70809022;
+}
+
+/* ========================================
+   13. RESPONSIVE DESIGN
+======================================== */
+@media (max-width: 575px) {
+    .school-banner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .school-banner img {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+
+/* ========================================
+   14. SCHOOL CONTENT TEXT COLOR
+======================================== */
+
+/* Vision, Mission, and Philosophy paragraphs */
+.school-card p {
+    color: #000000 !important;
+}
+
+/* School section headings */
+.school-card h1,
+.school-card h2,
+.school-card h3,
+.school-card h4 {
+    color: #000000;
+}
+
+/* Override Bootstrap secondary text */
+.school-card .text-secondary {
+    color: #000000 !important;
+}

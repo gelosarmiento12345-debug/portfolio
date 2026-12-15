@@ -1,0 +1,4 @@
+<?= $this->extend('portfolio/layout') ?><?= $this->section('content') ?>
+<section class="page-heading"><p class="eyebrow">SELECTED WORK</p><h1 class="display-4 fw-bold">Projects & experiments</h1><p class="lead text-secondary">A collection of group and learning projects. Replace sample content with your actual work.</p></section>
+<div class="row g-4 mt-2"><?php foreach($projects as $project): ?><div class="col-md-6 col-lg-4"><article class="project-card h-100"><img src="<?= base_url($project->getImage()) ?>" alt="Project placeholder" class="project-image"><div class="p-4"><h2 class="h4"><?= esc($project->getTitle()) ?></h2><p class="text-secondary"><?= esc($project->getDescription()) ?></p><div class="d-flex flex-wrap gap-2"><?php foreach($project->getTechnologies() as $tech): ?><span class="skill-chip"><?= esc($tech) ?></span><?php endforeach; ?></div></div></article></div><?php endforeach; ?></div>
+<?= $this->endSection() ?>
