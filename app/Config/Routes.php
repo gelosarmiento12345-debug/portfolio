@@ -3,7 +3,7 @@
 use CodeIgniter\Router\RouteCollection;
 
 /** @var RouteCollection $routes */
-$routes->get('/', 'Home::index'); // CodeIgniter default welcome page.
+$routes->get('/', 'Portfolio::index'); // CodeIgniter default welcome page.
 $routes->group('portfolio', static function (RouteCollection $routes): void {
     $routes->get('/', 'Portfolio::index');
     $routes->get('projects', 'Portfolio::projects');
